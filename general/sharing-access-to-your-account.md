@@ -3,7 +3,7 @@
 If you want someone to help manage your account, you can invite them without needing to share your login details.
 
 {% hint style="danger" %}
-Anyone you give access to can post as you and manage your Connectors. There is no way to limit what they can do, so only invite people you trust!
+Anyone you give access to can post as you and manage your Connectors. They can't manage who has access to your account, or your API keys, but there is no way to limit anything else they can do, so only invite people you trust!
 {% endhint %}
 
 **Inviting someone**
@@ -19,10 +19,20 @@ They will get an email with a link, and have seven days to accept it. Only an ac
 **Accepting an invite**
 
 1. Login to PostyFox, or [register](../getting-setup/registering/) if you haven't already
-2. Click the link in the email, or open your profile menu and click Manage access to see "Invitations waiting for you"
-3. Click Accept
+2. Click the link in the email, and the invite will be accepted automatically
 
-And that's it! To switch to their account, open your profile menu and select it under "Switch account". Select "My account" to go back to your own.
+If you don't have the email, open your profile menu, click Manage access, and click Accept next to the invite under "Invitations waiting for you".
+
+And that's it!
+
+**Switching accounts**
+
+1. Click Access on the left, or open your profile menu and click Manage access
+2. Click Switch account next to the account under "Accounts you can access"
+
+You can also open your profile menu and select the account under "Switch account". Select "My account" there to go back to your own.
+
+Access and API keys are hidden while you are managing someone else's account.
 
 **Removing access**
 
