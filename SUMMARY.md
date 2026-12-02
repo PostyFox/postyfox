@@ -15,27 +15,36 @@
   * [Adding two factor auth](getting-setup/registering/adding-two-factor-auth.md)
   * [Managing social signin (Google, Discord, etc)](getting-setup/registering/managing-social-signin-google-discord-etc.md)
 * [Adding Connectors](getting-setup/adding-connectors/README.md)
+  * [PostyFox Connect](getting-setup/adding-connectors/postyfox-connect.md)
   * [Akkoma](getting-setup/adding-connectors/akkoma.md)
   * [Artconomy](getting-setup/adding-connectors/artconomy.md)
-  * [BlueSky](getting-setup/adding-connectors/bluesky.md)
-  * [Discord (Web Hook)](getting-setup/adding-connectors/discord-web-hook.md)
+  * [Bluesky](getting-setup/adding-connectors/bluesky.md)
+  * [DeviantArt](getting-setup/adding-connectors/deviantart.md)
+  * [Discord (Webhook)](getting-setup/adding-connectors/discord-web-hook.md)
   * [Friendica](getting-setup/adding-connectors/friendica.md)
   * [FurAffinity](getting-setup/adding-connectors/furaffinity.md)
-  * [GoTo Social](getting-setup/adding-connectors/goto-social.md)
+  * [GoToSocial](getting-setup/adding-connectors/goto-social.md)
   * [Hometown](getting-setup/adding-connectors/hometown.md)
-  * [IceShrimp](getting-setup/adding-connectors/iceshrimp.md)
+  * [Iceshrimp](getting-setup/adding-connectors/iceshrimp.md)
   * [Instagram](getting-setup/adding-connectors/instagram.md)
+  * [Ko-fi](getting-setup/adding-connectors/ko-fi.md)
+  * [LinkedIn](getting-setup/adding-connectors/linkedin.md)
   * [Mastodon](getting-setup/adding-connectors/mastodon.md)
   * [Pixelfed](getting-setup/adding-connectors/pixelfed.md)
   * [Pleroma](getting-setup/adding-connectors/pleroma.md)
   * [SoFurry](getting-setup/adding-connectors/sofurry.md)
   * [Telegram](getting-setup/adding-connectors/telegram.md)
-  * [ToyHou.se](getting-setup/adding-connectors/toyhou.se.md)
+  * [Toyhouse](getting-setup/adding-connectors/toyhou.se.md)
   * [Tumblr](getting-setup/adding-connectors/tumblr.md)
   * [X (Twitter)](getting-setup/adding-connectors/x-twitter.md)
 
 ## GENERAL
 
+* [Creating a post](general/creating-a-post.md)
+* [Managing your posts](general/managing-your-posts.md)
+* [Templates and tag presets](general/templates-and-tag-presets.md)
+* [Sequences](general/sequences.md)
+* [Sharing access to your account](general/sharing-access-to-your-account.md)
 * [Outbound Requests](general/outbound-requests.md)
 
 ## Developing
@@ -47,6 +56,8 @@
 ## I need help!
 
 * [Bugs ... Issues](i-need-help/bugs-...-issues.md)
+* [I can't login](i-need-help/i-cant-login.md)
+* [Connector problems](i-need-help/connector-problems.md)
 * [I want my account deleted](i-need-help/i-want-my-account-deleted.md)
 
 ## I want to help

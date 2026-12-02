@@ -6,7 +6,7 @@ description: >-
 
 # Adding a Passkey
 
-We support Passkey login's once you have registered, allowing you to create and save a passkey securely onto each of your devices so that you can login with just a few taps - absolutely brilliant when all you want to do is post your latest creation or photograph or update!&#x20;
+We support Passkey logins once you have registered, allowing you to create and save a passkey securely onto each of your devices so that you can login with just a few taps - absolutely brilliant when all you want to do is post your latest creation or photograph or update!
 
 To add a passkey onto your account you need to:
 
@@ -17,17 +17,14 @@ To add a passkey onto your account you need to:
    Click the "Set up Passkey" on the right to create a passkey on your current device.\
    Note: You will probably be prompted to enter your password; this is normal!
 5. Click Register when prompted for the "Passkey Registration" (you probably don't want to tick the Sign Out from other devices box though!)
-6. Enter a name for your passkey (your device is a good name!) so you know what its linked to in the future
+6. Enter a name for your passkey (your device is a good name!) so you know what it's linked to in the future
 
 All done! You can now login with this passkey in the future.
 
-
-
 {% hint style="info" %}
-Some password managers, such as Bitwarden, can sync passkeys between your devices. However, if you do not use such a tool you will need to create a passkey for each of your devices in order to make the most of the experience.&#x20;
+Some password managers, such as Bitwarden, can sync passkeys between your devices. However, if you do not use such a tool you will need to create a passkey for each of your devices in order to make the most of the experience.
 {% endhint %}
 
 {% hint style="warning" %}
-Don't panic, there is no limit to how many you can have active; but remember to name them so you can remove them if you ever loose a device!
+Don't panic, there is no limit to how many you can have active; but remember to name them so you can remove them if you ever lose a device!
 {% endhint %}
-

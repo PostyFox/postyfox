@@ -2,9 +2,9 @@
 
 The Friendica connector authenticates to your account through OAuth; simply enter the instance URL and click the "Save & connect Friendica" button then follow the flow.
 
-<figure><img src="../../.gitbook/assets/image (10).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/add-friendica.png" alt="The Add Friendica connector window, with the Instance URL box and the Save &#x26; connect Friendica button"><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (11).png" alt="The Friendica page asking if you want to authorise PostyFox, with a Yes button"><figcaption></figcaption></figure>
 
 Once you click "Yes" you will be redirected back to PostyFox, and that is it!
 
