@@ -1,9 +1,5 @@
 # LinkedIn
 
-{% hint style="warning" %}
-The LinkedIn connector _should_ work ... but needs more testing. If you hit any problems, please let us know!
-{% endhint %}
-
 The LinkedIn connector authenticates to your account through OAuth; simply click the "Save & connect LinkedIn" button then follow the flow.
 
 <figure><img src="../../.gitbook/assets/add-linkedin.png" alt="The Add LinkedIn connector window, with the Save &#x26; connect LinkedIn button"><figcaption></figcaption></figure>

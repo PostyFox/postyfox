@@ -16,6 +16,7 @@ At this time, PostyFox currently supports:
 * GoToSocial
 * Hometown
 * Iceshrimp
+* LinkedIn
 * Mastodon
 * Pixelfed
 * Telegram
@@ -28,7 +29,6 @@ The following _should_ work ... but need more testing:
 * Discord (via Webhooks)
 * Inkbunny
 * Ko-fi
-* LinkedIn
 * Pleroma
 * SoFurry
 * Studiofed
