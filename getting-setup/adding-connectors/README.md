@@ -26,10 +26,12 @@ The following _should_ work ... but need more testing:
 * Artconomy
 * DeviantArt
 * Discord (via Webhooks)
+* Inkbunny
 * Ko-fi
 * LinkedIn
 * Pleroma
 * SoFurry
+* Studiofed
 * X (Twitter)
 
 The following are in place, but we are waiting on something before you can rely on them:
