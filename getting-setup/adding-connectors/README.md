@@ -19,8 +19,10 @@ At this time, PostyFox currently supports:
 * LinkedIn
 * Mastodon
 * Pixelfed
+* Studiofed
 * Telegram
 * Tumblr
+* X (Twitter) (unofficial)
 
 The following _should_ work ... but need more testing:
 
@@ -31,8 +33,6 @@ The following _should_ work ... but need more testing:
 * Ko-fi
 * Pleroma
 * SoFurry
-* Studiofed
-* X (Twitter)
 
 The following are in place, but we are waiting on something before you can rely on them:
 

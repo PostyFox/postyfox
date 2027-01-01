@@ -44,6 +44,7 @@
 
 * [Creating a post](general/creating-a-post.md)
 * [Managing your posts](general/managing-your-posts.md)
+* [Comments](general/comments.md)
 * [Templates and tag presets](general/templates-and-tag-presets.md)
 * [Sequences](general/sequences.md)
 * [Sharing access to your account](general/sharing-access-to-your-account.md)

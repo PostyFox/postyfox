@@ -1,9 +1,5 @@
 # Studiofed
 
-{% hint style="warning" %}
-The Studiofed connector _should_ work ... but needs more testing. If you hit any problems, please let us know!
-{% endhint %}
-
 The Studiofed connector authenticates to your account through OAuth; simply enter the URL of the Studiofed server your account is on and click the "Save & connect Studiofed" button then follow the flow.
 
 <figure><img src="../../.gitbook/assets/add-studiofed.png" alt="The Add Studiofed connector window, with the Server URL box and the Save &#x26; connect Studiofed button"><figcaption></figcaption></figure>
@@ -28,3 +24,5 @@ When you are done, click Save connector.
 * If you set a rating, General posts are marked not sensitive and anything higher is marked sensitive. With no rating, your account's own setting is used.
 
 You can also choose the visibility (Public, Unlisted or Followers only), the licence, and a content warning for each post.
+
+You can also repost (boost) your post after a delay, from the same account, another one on the same server, or any of your Fediverse accounts.

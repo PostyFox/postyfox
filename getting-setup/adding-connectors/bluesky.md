@@ -26,8 +26,12 @@ Once you create the app password in Bluesky, it will only be visible that once; 
 
 **Posting to Bluesky**
 
-* Posts can be up to 300 characters.
-* You can attach up to four images.
+* Posts can be up to 300 characters; anything longer can be [split into a thread](../../general/creating-a-post.md).
+* You can attach up to four images, or one video of up to 10 minutes.
 * The Mature, Adult and Extreme ratings are posted as Bluesky content labels.
 
 You can also choose the languages, who can reply, and if quote posts are allowed for each post.
+
+{% hint style="info" %}
+If you connected with OAuth before 17 December 2026, you will need to reconnect before we can show your [comments](../../general/comments.md).
+{% endhint %}

@@ -22,6 +22,10 @@ When you are done, click Save connector.
 
 You can also choose the gallery folders, comments and AI options for each post, or upload to Sta.sh without publishing.
 
+{% hint style="info" %}
+If you connected before 17 December 2026, you will need to reconnect before we can show your [comments](../../general/comments.md).
+{% endhint %}
+
 **Troubleshooting**
 
 If your post fails with a message saying that you must accept the DeviantArt submission policy or terms of service, you will need to login to DeviantArt and accept these there; we can't do this for you.
