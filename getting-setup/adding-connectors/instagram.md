@@ -35,3 +35,11 @@ Click the "Save & connect Instagram" button to start the login flow.
 <figure><img src="../../.gitbook/assets/image (33).png" alt="The Instagram page showing the access PostyFox is requesting, with Allow and Cancel buttons"><figcaption></figcaption></figure>
 
 Click Allow, and you will be returned to PostyFox.
+
+**Posting to Instagram**
+
+* Every post needs at least one image or video; you can attach up to 20.
+* Captions can be up to 2200 characters. Instagram does not have a title.
+* Images need to be between 4:5 (portrait) and 1.91:1 (landscape); we will ask you to pad or crop any which aren't.
+* If you attach several images, Instagram crops them all to the shape of the first one.
+* Tags are added into the text, as Instagram does not have anywhere else to put them.
